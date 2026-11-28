@@ -43,6 +43,10 @@ This repository contains the data science project for the Introduction to Data S
 
 ## How to recreate this project?
 
+### Setup & Data Access
+* Install dependencies from `requirements.txt`
+* Because 2026 FastF1 telemetry requires authentication, add your own F1 TV credentials (`F1_USERNAME` and `F1_PASSWORD`) to a `.env` file in the root folder before running the notebooks in `/results/`.
+
 ### Analytical Approach
 1. **Set clear goals:** Pick a specific question or topic you want to investigate in Formula 1.
 2. **Collect context, not just API numbers:** Relying solely on raw API data is lazy. Gather official FIA technical documents and race weekend news to understand *why* something is happening on track.
