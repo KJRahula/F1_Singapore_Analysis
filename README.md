@@ -18,19 +18,6 @@ This repository contains the data science project for the Data Science course fo
 
 ---
 
-## Course Project Timeline
-
-| Date | Milestone / Deliverable | Details |
-| :--- | :--- | :--- |
-| **Mon, 2 Nov (12:00)** | Project Kick-off Slide | Submitted project title, description, and team members to the practice group document. |
-| **2–4 Nov** | Practice Session Presentation | Project topic introduction during the kick-off practice session. |
-| **Mon, 9 Nov** | Project Homework 1 | **CRISP-DM Part 1:** Business Understanding & Data Understanding. |
-| **Mon, 30 Nov** | Project Homework 2 | **CRISP-DM Part 2:** Data Preparation, Modeling, & Evaluation. |
-| **Mon, 7 Dec** | Final Project Submission | Submission of the Poster PDF, Project Info Form, Teamwork Form, and repository link. |
-| **Thu, 10 Dec** | **Poster Session** | Live project poster presentation at the Delta Building. |
-
----
-
 ## Repository Structure
 
 ```text
@@ -44,3 +31,13 @@ This repository contains the data science project for the Data Science course fo
 │       └── FIA documents/         # Official FIA technical submissions & event documents
 ├── .gitignore                    # Standard Git ignore configuration
 └── README.md                     # Project documentation and guide
+```
+---
+
+## How to recreate this project?
+
+### Analytical Approach
+1. **Set clear goals:** Pick a specific question or topic you want to investigate in Formula 1.
+2. **Collect context, not just API numbers:** Relying solely on raw API data is lazy. Gather official FIA technical documents and race weekend news to understand *why* something is happening on track.
+3. **Solve the problem with data:** Identify which specific telemetry metrics best isolate the variables you care about to prove or disprove your hypothesis.
+4. **Present your findings:** Visualize the results clearly and turn the data into a valuable learning moment.
