@@ -26,7 +26,7 @@ This repository contains the data science project for the Introduction to Data S
 │   └── HW10/IDS2026_HW10/          # Data preparation, modeling, evaluation & poster prep
 ├── project_notebooks/
 │   └── testing_notebook.ipynb      # Initial API exploration and data testing
-├── results/                        #The actual results of the project that i found out.
+├── results/                        # The actual results of the project that i found out.
 │   ├── Goal_1_Mercedes_upgrades.ipynb
 │   ├── Goal_2_Mercedes_Engine difference.ipynb
 │   └── Goal_3_RedBull_Teammate_difference.ipynb
