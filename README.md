@@ -1,7 +1,9 @@
 # F1 Singapore Grand Prix Analysis
 
 **Course:** Introduction to Data Science
-**Institution:** University of Tartu  
+
+**Institution:** University of Tartu
+
 **Author:** Karl Jaan Rahula  
 
 ---
