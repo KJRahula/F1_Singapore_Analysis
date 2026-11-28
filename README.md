@@ -1,6 +1,6 @@
-# F1 Singapore Grand Prix Data Analysis
+# F1 Singapore Grand Prix Analysis
 
-**Course:** Data Science (IDS2026) – Group Project  
+**Course:** Introduction to Data Science
 **Institution:** University of Tartu  
 **Author:** Karl Jaan Rahula  
 
@@ -8,30 +8,37 @@
 
 ## Project Context & Goals
 
-This repository contains the data science project for the Data Science course focused on analyzing lap timing and telemetry data from the Formula 1 Singapore Grand Prix using the FastF1 API.
+This repository contains the data science project for the Introduction to Data Science course, focused on analyzing lap timing and telemetry data from the 2026 Formula 1 Singapore Grand Prix using the FastF1 API and official FIA technical documentation.
 
 ### Project Goals
 
-* **Goal 1: Impact of Mercedes upgrades.** Analyze the telemetry of Mercedes drivers using different aerodynamic/spec upgrades during the Singapore GP to quantify how car performance differ between specifications.
-* **Goal 2: Mercedes Engine Performance across teams.** Four out of ten teams use Mercedes power units. By isolating engine performance, we evaluate which telemetry details create performance gaps between these teams.
-* **Goal 3: Red Bull drivers driving style.** Compare telemetry between Red Bull drivers to analyze how individual driving styles affect lap times on a street circuit.
+- **Goal 1: Impact of Mercedes upgrades.** Analyze the telemetry of Mercedes drivers using different aerodynamic/spec upgrades during the Singapore GP to quantify how car performance differs between specifications.
+- **Goal 2: Mercedes Engine Performance across teams.** Four out of eleven teams use Mercedes power units. By isolating engine performance, we evaluate which telemetry details create performance gaps between these teams.
+- **Goal 3: Red Bull drivers driving style.** Compare telemetry between Red Bull drivers to analyze how individual driving styles affect lap times on a street circuit.
 
 ---
 
 ## Repository Structure
 
 ```text
-├── Course notebooks/
-│   ├── HM7/                      # Course Project Homework 1 deliverables & CRISP-DM notebooks
-│   │   └── IDS2026_HW07/
-│   └── Project Notebooks/
-│       └── The_testing_notebook.ipynb  # Main experimental and data preparation notebook
+├── course_notebooks/
+│   ├── HW7/IDS2026_HW07/           # Project setup, business & data understanding
+│   └── HW10/IDS2026_HW10/          # Data preparation, modeling, evaluation & poster prep
+├── project_notebooks/
+│   └── testing_notebook.ipynb      # Initial API exploration and data testing
+├── results/                        #The actual results of the project that i found out.
+│   ├── Goal_1_Mercedes_upgrades.ipynb
+│   ├── Goal_2_Mercedes_Engine difference.ipynb
+│   └── Goal_3_RedBull_Teammate_difference.ipynb
 ├── docs/
-│   └── Outside variables/
-│       └── FIA documents/         # Official FIA technical submissions & event documents
-├── .gitignore                    # Standard Git ignore configuration
-└── README.md                     # Project documentation and guide
+│   ├── Outside variables/          # FIA car presentation submissions, PU element logs & notes
+│   ├── Qualifying Documents/       # Official FIA qualifying classification & infringement docs
+│   └── img/                        # Circuit maps and visual assets
+├── requirements.txt                # Python dependencies
+├── .gitignore                      # Standard Git ignore configuration
+└── README.md                       # Project documentation and guide
 ```
+
 ---
 
 ## How to recreate this project?
