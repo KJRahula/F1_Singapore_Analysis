@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 env/
+.syncthing.*.tmp
 
 # Jupyteri ajutised failid
 .ipynb_checkpoints/
